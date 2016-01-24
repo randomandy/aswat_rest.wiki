@@ -28,6 +28,7 @@ Create the new database:
 Fill the new DB with some test data:
 * `sqlite3 aswat_shop.db < db/mock_data.sql`
 
+## Run & Test
 
 That's it! Now you can run the application using Mojolicious' development server `morbo`.
 Run the following command from your git checkout:
