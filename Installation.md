@@ -20,6 +20,15 @@ To install a Perl module from the CPAN library (http://www.cpan.org/), simply us
 * `cpan Mojo::JSON`
 * `cpan Data::Dumper`
 
+## Database
+You can always delete your current database in your git checkout and create a new one:
+* `rm aswat_shop.db`
+Create the new database:
+* `sqlite3 aswat_shop.db < db/aswat_shop.sql`
+Fill the new DB with some test data:
+* `sqlite3 aswat_shop.db < db/mock_data.sql`
+
+
 That's it! Now you can run the application using Mojolicious' development server `morbo`.
 Run the following command from your git checkout:
 `morbo rest_server.pl`
