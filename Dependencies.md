@@ -3,6 +3,7 @@ Language:
 
 Perl Modules:
 - Mojolicious
+- Mojo::SQLite
 
 DB:
 - SQLite 3
