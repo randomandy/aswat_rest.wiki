@@ -1,5 +1,5 @@
 Language:
-Perl 5.16 or higher (developed in 5.22)
+- Perl 5.16 or higher (developed in 5.22)
 
 Perl Modules:
 - Mojolicious
