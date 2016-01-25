@@ -4,6 +4,8 @@ Language:
 Perl Modules:
 - Mojolicious
 - Mojo::SQLite
+- Date::Parse
+- Data::Dumper
 
 DB:
 - SQLite 3
