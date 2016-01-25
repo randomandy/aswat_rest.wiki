@@ -45,3 +45,21 @@
 
 #### URL
 `PUT http://localhost:3000/user/3`
+
+## List all users
+`GET /user`
+
+### Example
+`PUT http://localhost:3000/user/3`
+
+## Delete existing user
+`DELETE /user/ID`
+
+### URL Parameters
+* `USER_ID`
+  * Allowed characters: integer (0-9)
+  * Minimum length: 1
+  * Maximum length: 5
+
+### Example
+`DELETE http://localhost:3000/user/3`
