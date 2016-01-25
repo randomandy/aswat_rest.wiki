@@ -1,5 +1,11 @@
 ## All /user features are "ADMIN only" features
 
+## Features
+* [Create new user](https://github.com/randomandy/aswat_rest/wiki/User#create-new-user)
+* [Edit existing user](https://github.com/randomandy/aswat_rest/wiki/User#edit-existing-user)
+* [List all users](https://github.com/randomandy/aswat_rest/wiki/User#list-all-users)
+* [Delete existing user](https://github.com/randomandy/aswat_rest/wiki/User#delete-existing-user)
+
 ## Create new user
 `POST /user`
 
