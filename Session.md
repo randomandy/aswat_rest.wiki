@@ -1,10 +1,8 @@
 ## All /user features are "ADMIN only" features
 
 ## Features
-* [Create new user](https://github.com/randomandy/aswat_rest/wiki/User#create-new-user)
-* [Edit existing user](https://github.com/randomandy/aswat_rest/wiki/User#edit-existing-user)
-* [List all users](https://github.com/randomandy/aswat_rest/wiki/User#list-all-users)
-* [Delete existing user](https://github.com/randomandy/aswat_rest/wiki/User#delete-existing-user)
+* [Login, create new session and get a session token](https://github.com/randomandy/aswat_rest/wiki/Session#login-create-new-session-and-get-a-session-token)
+* [Logout and delete session](https://github.com/randomandy/aswat_rest/wiki/Session#logout-and-delete-session)
 
 ## Login, create new session and get a session token
 `POST /api/v1/sessions`
