@@ -8,6 +8,7 @@ Perl Modules:
 - Mojo::JSON
 - Mojolicious::Plugin::BasicAuth
 - Mojolicious::Plugin::REST
+- Mojolicious::Plugin::YamlConfig
 - Date::Parse
 - Data::Dumper
 
