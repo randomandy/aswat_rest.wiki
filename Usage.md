@@ -24,16 +24,16 @@ A detailed description of each route plus examples can be found here:
 
 ### Routes
 
-* `GET /session
-* `DELETE /session
-* `GET /product
-* `GET /product/:id
-* `GET /cart
-* `PUT /cart/:productid
-* `DELETE /cart/:productid
-* `POST /user
-* `PUT /user/:userid
-* `GET /user
-* `DELETE /user/:userid
+* `GET /session`
+* `DELETE /session`
+* `GET /product`
+* `GET /product/:id`
+* `GET /cart`
+* `PUT /cart/:productid`
+* `DELETE /cart/:productid`
+* `POST /user`
+* `PUT /user/:userid`
+* `GET /user`
+* `DELETE /user/:userid`
 
 As you can see I've improved the route design quite a bit in the full scale Mojolicious app.
