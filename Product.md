@@ -1,7 +1,7 @@
 ## All Product routes are public
 
 ## Features
-* [Get a list of all available products](https://github.com/randomandy/aswat_rest/wiki/Session#login-create-new-session-and-get-a-session-token)
+* [Get a list of all available products](https://github.com/randomandy/aswat_rest/wiki/Product#get-a-list-of-all-available-products)
 * [Get details of one particular product](https://github.com/randomandy/aswat_rest/wiki/Session#logout-and-delete-session)
 
 ## Get a list of all available products
