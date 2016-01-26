@@ -61,17 +61,22 @@ The full documentation of all available routes can be found [here](https://githu
 
 ### Mojolicious::Lite app
 
+* Navigate to your project checkout:
+* Run the application with the `morbo` server:
+  * `morbo rest_server.pl`
 
-Run the following command from your git checkout:
-`morbo rest_server.pl`
+You should see the something like this in your terminal:
 
-You should see the following message in your terminal:
 `Server available at http://127.0.0.1:3000`
 
 The server is up and running and now accepts requests.
-You can simply test it using the text browser `curl`.
-This will fetch all products from the REST API:
+You can simply test it using the text browser `curl`:
+
 `curl -X GET http://localhost:3000/product`
+
+This will fetch all products from the REST API:
+
+`{"products":[{"stock":1,"id":1,"name":"The One Ring"},{"stock":5,"id":2,"name":"Secret Death Star Plans"},{"stock":2,"id":3,"name":"Piccards Chair"}]}`
 
 Another great way of testing RESTful APIs is the Chrome Addon `Postman`:
 https://chrome.google.com/webstore/detail/postman/fhbjgbiflinjbdggehcddcbncdddomop?hl=en
