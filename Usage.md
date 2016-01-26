@@ -19,6 +19,7 @@ A detailed description of each route plus examples can be found here:
 * [Session](https://github.com/randomandy/aswat_rest/wiki/Session)
 * [Product](https://github.com/randomandy/aswat_rest/wiki/Product)
 * [Cart](https://github.com/randomandy/aswat_rest/wiki/Cart)
+* [User](https://github.com/randomandy/aswat_rest/wiki/User)
 
 ## Mojolicious::Lite app
 
