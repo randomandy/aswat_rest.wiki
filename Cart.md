@@ -2,8 +2,9 @@
 Handles the user's shopping cart. You can add new items or remove them. Quantity and availability is handled as well.
 
 ## Features
-* [Login, create new session and get a session token](https://github.com/randomandy/aswat_rest/wiki/Session#login-create-new-session-and-get-a-session-token)
-* [Logout and delete session](https://github.com/randomandy/aswat_rest/wiki/Session#logout-and-delete-session)
+* [Get user cart](https://github.com/randomandy/aswat_rest/wiki/Cart#add-product-to-cart)
+* [Add product to cart](https://github.com/randomandy/aswat_rest/wiki/Session#logout-and-delete-session)
+* [Remove product from cart](https://github.com/randomandy/aswat_rest/wiki/Session#logout-and-delete-session)
 
 ## Get user cart
 `GET /api/v1/carts`
@@ -38,7 +39,7 @@ Handles the user's shopping cart. You can add new items or remove them. Quantity
   "success": 1
 }`
 
-## Removed product from cart
+## Remove product from cart
 `DELETE /api/v1/carts/:productId`
 
 ### HTTP Header
