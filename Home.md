@@ -5,6 +5,7 @@ Welcome to the aswat_rest wiki!
 * [Code](https://github.com/randomandy/aswat_rest/wiki/Code)
 * [Dependencies](https://github.com/randomandy/aswat_rest/wiki/Dependencies)
 * [Installation](https://github.com/randomandy/aswat_rest/wiki/Installation)
+* [Testing](https://github.com/randomandy/aswat_rest/wiki/Testing)
 * [Usage](https://github.com/randomandy/aswat_rest/wiki/Usage)
 * [Product](https://github.com/randomandy/aswat_rest/wiki/Product)
 * [Session](https://github.com/randomandy/aswat_rest/wiki/Session)
