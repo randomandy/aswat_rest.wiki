@@ -3,8 +3,8 @@ Handles the user's shopping cart. You can add new items or remove them. Quantity
 
 ## Features
 * [Get user cart](https://github.com/randomandy/aswat_rest/wiki/Cart#add-product-to-cart)
-* [Add product to cart](https://github.com/randomandy/aswat_rest/wiki/Session#logout-and-delete-session)
-* [Remove product from cart](https://github.com/randomandy/aswat_rest/wiki/Session#logout-and-delete-session)
+* [Add product to cart](https://github.com/randomandy/aswat_rest/wiki/Cart#add-product-to-cart)
+* [Remove product from cart](https://github.com/randomandy/aswat_rest/wiki/Cart#remove-product-from-cart)
 
 ## Get user cart
 `GET /api/v1/carts`
