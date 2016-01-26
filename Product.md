@@ -2,7 +2,7 @@
 
 ## Features
 * [Get a list of all available products](https://github.com/randomandy/aswat_rest/wiki/Product#get-a-list-of-all-available-products)
-* [Get details of one particular product](https://github.com/randomandy/aswat_rest/wiki/Session#logout-and-delete-session)
+* [Get details of one particular product](https://github.com/randomandy/aswat_rest/wiki/Product#get-details-of-one-particular-product)
 
 ## Get a list of all available products
 `GET /api/v1/products`
