@@ -14,11 +14,15 @@ To install a Perl module from the CPAN library (http://www.cpan.org/), simply us
 `sudo cpan MYMODULE`
 
 ### Modules to be installed (as superuser/root)
-* `cpan Mojolicious`
-* `cpan Mojolicious::Lite`
-* `cpan Mojo::SQLite`
-* `cpan Mojo::JSON`
-* `cpan Data::Dumper`
+`* cpan Mojolicious`
+`* cpan Mojo::SQLite`
+`* cpan Mojo::Log`
+`* cpan Mojo::JSON`
+`* cpan Mojolicious::Plugin::BasicAuth`
+`* cpan Mojolicious::Plugin::REST`
+`* cpan Mojolicious::Plugin::YamlConfig`
+`* cpan Date::Parse`
+`* cpan Data::Dumper`
 
 ## Database
 You can always delete your current database in your git checkout and create a new one:
@@ -30,7 +34,34 @@ Fill the new DB with some test data:
 
 ## Run & Test
 
-That's it! Now you can run the application using Mojolicious' development server `morbo`.
+That's it! Now you can run the application using Mojolicious' development server `morbo`, or the production server `hypnotoad`.
+
+### Mojolicious app
+
+* Navigate to the `aswat_shop` directory in your project checkout:
+  * $PROJECT_ROOT/aswat_shop/
+* Run the application with the `morbo` server:
+  * `morbo script/aswat_shop`
+
+You should see the something like this in your terminal:
+
+`Server available at http://127.0.0.1:3000`
+
+The server is up and running and now accepts requests.
+You can simply test it using the text browser `curl`:
+
+`curl -X GET http://localhost:3000/api/v1/products`
+
+This will fetch all products from the REST API:
+
+`{"products":[{"stock":1,"id":1,"name":"The One Ring"},{"stock":5,"id":2,"name":"Secret Death Star Plans"},{"stock":2,"id":3,"name":"Piccards Chair"}]}`
+
+The full documentation of all available routes can be found [here](https://github.com/randomandy/aswat_rest/wiki/Usage)
+
+
+### Mojolicious::Lite app
+
+
 Run the following command from your git checkout:
 `morbo rest_server.pl`
 
