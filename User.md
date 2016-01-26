@@ -1,4 +1,6 @@
-## All /user features are "ADMIN only" features
+## Description
+Create, edit, list and delete users.
+**All /user features are "ADMIN only" features**
 
 ## Features
 * [Create new user](https://github.com/randomandy/aswat_rest/wiki/User#create-new-user)
@@ -7,7 +9,11 @@
 * [Delete existing user](https://github.com/randomandy/aswat_rest/wiki/User#delete-existing-user)
 
 ## Create new user
-`POST /user`
+`POST /api/v1/users`
+
+### HTTP Header
+* Key: `x-aswat-token`
+* Value: `6b39a2b97897d94fcbb56bfff983ec2b`
 
 ### Parameters
 * `username`
@@ -25,7 +31,11 @@
 `{"username":"andy123", "password":"mYs3Cr3t!", "is_admin":1}`
 
 ## Edit existing user
-`PUT /user/ID`
+`PUT /api/v1/users/:userId`
+
+### HTTP Header
+* Key: `x-aswat-token`
+* Value: `6b39a2b97897d94fcbb56bfff983ec2b`
 
 ### URL Parameters
 * `USER_ID`
@@ -50,16 +60,24 @@
 `{"password":"mYs3Cr3t!", "is_admin":1}`
 
 #### URL
-`PUT http://localhost:3000/user/3`
+`PUT http://localhost:3000/api/v1/users/3`
 
 ## List all users
-`GET /user`
+`GET /api/v1/users`
+
+### HTTP Header
+* Key: `x-aswat-token`
+* Value: `6b39a2b97897d94fcbb56bfff983ec2b`
 
 ### Example
-`PUT http://localhost:3000/user/3`
+`GET http://localhost:3000/api/v1/users`
 
 ## Delete existing user
-`DELETE /user/ID`
+`DELETE /api/v1//users/ID`
+
+### HTTP Header
+* Key: `x-aswat-token`
+* Value: `6b39a2b97897d94fcbb56bfff983ec2b`
 
 ### URL Parameters
 * `USER_ID`
@@ -68,4 +86,4 @@
   * Maximum length: 5
 
 ### Example
-`DELETE http://localhost:3000/user/3`
+`DELETE http://localhost:3000/api/v1//users/3`
